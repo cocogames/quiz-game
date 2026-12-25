@@ -5,29 +5,30 @@ li {
   height: 48px;
   line-height: 48px;
   border-radius: 24px;
-  //border: 1px solid #dadada;
   text-align: left;
   text-indent: 23px;
-  color: #444;
+  color: #29243f;
   font-size: 16px;
   font-weight: 600;
   transition: all .8s;
+  background-color: #fff;
   background-size: 0 100%;
-  box-shadow: 0 0 4px 4px rgba(200, 200, 200, .1);
+  box-shadow: 0 0 0 1px #e2daef, 0 5px 14px rgba(65, 46, 112, .09);
   .rate {
     font-size: 14px;
     font-weight: 500;
-    color: #c9c9c9;
+    color: #766c89;
     margin-right: 12px;
     float: right;
   }
 }
 .wrong {
-  background: linear-gradient(to left, #f84c7f, #fec1d3) no-repeat;
+  background: linear-gradient(to left, #b64c68, #efd2dc) no-repeat;
 }
 .right {
-  background: linear-gradient(to left, #439421, #b0e94f) no-repeat;
+  background: linear-gradient(to left, #6750c9, #b8a8e2) no-repeat;
   background-size: 100% 100%;
+  color: #fff;
   .rate {
     color: #fff;
   }

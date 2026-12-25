@@ -57,7 +57,7 @@
       <BeginButton
         class="activity-btn"
         @click.native="play('activity')"
-        :propsStyle="{ backgroundColor: '#198cf9' }"
+        :propsStyle="{ backgroundColor: '#6750c9', color: '#fff' }"
       >
         <img class="activity-img" src="../../assets/activity.png" alt="begin">
         <span class="activity-intro">

@@ -10,7 +10,7 @@
   position: fixed;
   top: 0;
   left: 0;
-  background-color: #fff;
+  background-color: #f7f5fb;
   // 对应倒计时z-index为1
   z-index: 2;
   display: flex;
@@ -42,7 +42,7 @@
     line-height: 20px;
     text-align: center;
     .score {
-      color: #1f3085;
+      color: #6750c9;
       font-weight: 600;
     }
   }
@@ -58,7 +58,7 @@
   .tip {
     margin-top: 16px;
     font-size: 12px;
-    color: #062fa1;
+    color: #6750c9;
     text-decoration: none;
     display: flex;
     align-items: center;

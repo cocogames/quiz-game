@@ -10,11 +10,12 @@
   left: 50%;
   transform: translateX(-50%);
   padding: 10px 14px;
-  border-radius: 3px;
+  border-radius: 10px;
   font-size: 12px;
   line-height: 22px;
   text-align: center;
-  color: #eee;
-  background-color: #666;
+  color: #fff;
+  background-color: #29243f;
+  box-shadow: 0 8px 24px rgba(25, 18, 48, .24);
   z-index: 1;
 }
